@@ -35,11 +35,13 @@ And try the cli commands with `pnpm --filter=creanote start` followed by the com
 pnpm --filter=creanote start --help
 ```
 
-For the website:
+For the website (Vite + React, requires Node.js 26 or higher):
 
 ```sh
 pnpm --filter=www dev
 ```
+
+The website is built with `pnpm --filter=www build` (static, prerendered output in `apps/www/dist`) and deployed with [`apps/www/Dockerfile`](./apps/www/Dockerfile), using the repository root as build context.
 
 ### Before Committing
 
