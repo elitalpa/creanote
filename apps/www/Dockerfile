@@ -4,7 +4,7 @@
 FROM node:26-alpine AS build
 WORKDIR /repo
 
-COPY package.json pnpm-lock.yaml pnpm-workspace.yaml .npmrc ./
+COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
 # Node 25+ no longer ships corepack, so install the pnpm version pinned in package.json#packageManager
 RUN npm install -g "$(node -p "require('./package.json').packageManager")"
 
